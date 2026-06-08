@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>さーこ先生 | 起業初心者のための収益化体験プログラム</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Serif+JP:wght@300;400;500;700&family=Zen+Old+Mincho:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --rose: #e8b4b8;
+  --rose-deep: #d4868c;
+  --rose-pale: #f5e6e8;
+  --rose-blush: #fdf0f1;
+  --gold: #c9a96e;
+  --gold-light: #e8d5b7;
+  --white: #fefefe;
+  --cream: #faf7f5;
+  --text-dark: #3a2a2c;
+  --text-mid: #6b4c50;
+  --text-light: #9e7880;
+  --shadow-soft: 0 8px 40px rgba(180, 100, 110, 0.12);
+  --shadow-card: 0 4px 24px rgba(180, 100, 110, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Noto Serif JP', serif;
+  background: var(--white);
+  color: var(--text-dark);
+  overflow-x: hidden;
+  line-height: 1.9;
+}
+
+/* ── Decorative Elements ── */
+.petal {
+  position: absolute;
+  border-radius: 50% 0 50% 0;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+/* ── Typography ── */
+.serif-italic {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+}
+
+.heading-en {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.15em;
+  color: var(--rose-deep);
+  font-weight: 300;
+}
+
+/* ── Buttons ── */
+.btn-cta {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--rose-deep) 0%, #c47078 50%, var(--rose-deep) 100%);
+  background-size: 200% 200%;
+  color: var(--white);
+  padding: 18px 48px;
+  border-radius: 50px;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  box-shadow: 0 6px 30px rgba(212, 134, 140, 0.45);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border: none;
+  animation: btnPulse 3s ease-in-out infinite;
+}
+
+.btn-cta::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+  transition: left 0.5s;
+}
+
+.btn-cta:hover::before { left: 100%; }
+.btn-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(212, 134, 140, 0.55);
+  background-position: right center;
+}
+
+@keyframes btnPulse {
+  0%, 100% { box-shadow: 0 6px 30px rgba(212, 134, 140, 0.45); }
+  50% { box-shadow: 0 6px 40px rgba(212, 134, 140, 0.65); }
+}
+
+/* ── Section Base ── */
+section {
+  padding: 80px 24px;
+  position: relative;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* ── Section Label ── */
+.section-label {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-label .en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  color: var(--rose-deep);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.section-label h2 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* ─────────────────────────────────────
+   1. FIRST VIEW
+───────────────────────────────────── */
+#hero {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #fff5f6 0%, #fdf0f1 40%, #fff8f4 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 24px 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+#hero::before {
+  content: '';
+  position: absolute;
+  top: -100px; right: -100px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(232, 180, 184, 0.3) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+#hero::after {
+  content: '';
+  position: absolute;
+  bottom: -80px; left: -80px;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.hero-inner {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(232, 180, 184, 0.25);
+  border: 1px solid rgba(212, 134, 140, 0.3);
+  color: var(--rose-deep);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  padding: 6px 20px;
+  border-radius: 20px;
+  margin-bottom: 36px;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.hero-catch {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.65;
+  color: var(--text-dark);
+  margin-bottom: 28px;
+  letter-spacing: 0.04em;
+}
+
+.hero-catch em {
+  font-style: normal;
+  color: var(--rose-deep);
+  position: relative;
+}
+
+.hero-catch em::after {
+  content: '';
+  position: absolute;
+  bottom: -3px; left: 0;
+  width: 100%; height: 2px;
+  background: linear-gradient(90deg, var(--rose), var(--gold));
+  border-radius: 2px;
+}
+
+.hero-sub {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 1.95;
+  margin-bottom: 44px;
+  font-weight: 300;
+}
+
+.hero-deco {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 0 auto 44px;
+}
+
+/* ─────────────────────────────────────
+   2. WORRIES
+───────────────────────────────────── */
+#worries {
+  background: var(--white);
+}
+
+.worry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.worry-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: var(--rose-blush);
+  border: 1px solid rgba(232, 180, 184, 0.4);
+  border-radius: 16px;
+  padding: 20px 24px;
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: all 0.5s ease;
+}
+
+.worry-item.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.worry-check {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--rose), var(--rose-deep));
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.worry-check svg {
+  width: 14px; height: 14px;
+  stroke: white;
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.worry-text {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+.worry-text strong {
+  color: var(--text-dark);
+  font-weight: 500;
+  display: block;
+  font-size: 1rem;
+}
+
+/* ─────────────────────────────────────
+   3. TRUTH
+───────────────────────────────────── */
+#truth {
+  background: linear-gradient(160deg, var(--cream) 0%, #fff5f6 100%);
+}
+
+.truth-quote {
+  text-align: center;
+  padding: 40px 32px;
+  background: var(--white);
+  border-radius: 24px;
+  border: 1px solid rgba(232, 180, 184, 0.35);
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.truth-quote::before {
+  content: '"';
+  position: absolute;
+  top: -20px; left: 20px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 120px;
+  color: rgba(232, 180, 184, 0.2);
+  line-height: 1;
+}
+
+.truth-quote p {
+  font-size: 1.2rem;
+  line-height: 1.85;
+  color: var(--text-dark);
+  font-weight: 500;
+  position: relative;
+  z-index: 1;
+}
+
+.truth-quote p em {
+  font-style: normal;
+  color: var(--rose-deep);
+}
+
+.truth-body {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 2;
+  text-align: left;
+}
+
+.truth-body p {
+  margin-bottom: 20px;
+}
+
+.truth-highlight {
+  background: linear-gradient(135deg, rgba(232,180,184,0.2), rgba(201,169,110,0.15));
+  border-left: 3px solid var(--rose-deep);
+  padding: 20px 24px;
+  border-radius: 0 12px 12px 0;
+  margin: 24px 0;
+  font-size: 1rem;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+/* ─────────────────────────────────────
+   4. BENEFITS
+───────────────────────────────────── */
+#benefits {
+  background: var(--white);
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.benefit-card {
+  background: linear-gradient(145deg, var(--rose-blush), var(--white));
+  border: 1px solid rgba(232, 180, 184, 0.35);
+  border-radius: 20px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.benefit-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.benefit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+}
+
+.benefit-icon {
+  font-size: 2rem;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.benefit-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.benefit-desc {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  line-height: 1.7;
+}
+
+/* ─────────────────────────────────────
+   5. WHY
+───────────────────────────────────── */
+#why {
+  background: linear-gradient(135deg, var(--rose-blush) 0%, #fff8f0 100%);
+}
+
+.why-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 20px;
+  border-left: 4px solid var(--rose-deep);
+}
+
+.why-card:last-child { margin-bottom: 0; }
+
+.why-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  color: rgba(232, 180, 184, 0.5);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.why-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.why-body {
+  font-size: 0.9rem;
+  color: var(--text-mid);
+  line-height: 1.9;
+}
+
+/* ─────────────────────────────────────
+   6. FOR WHO / NOT FOR WHO
+───────────────────────────────────── */
+#forwhom {
+  background: var(--white);
+}
+
+.forwhom-block {
+  margin-bottom: 48px;
+}
+
+.forwhom-block:last-child { margin-bottom: 0; }
+
+.forwhom-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.forwhom-emoji {
+  font-size: 1.6rem;
+}
+
+.forwhom-label h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.forwhom-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.forwhom-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.92rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: var(--rose-blush);
+  border: 1px solid rgba(232,180,184,0.3);
+}
+
+.forwhom-list.not-for li {
+  background: #faf8f8;
+  border-color: rgba(180,180,180,0.2);
+}
+
+.forwhom-list li::before {
+  content: '✦';
+  color: var(--rose-deep);
+  font-size: 0.7rem;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.forwhom-list.not-for li::before {
+  content: '✕';
+  color: #c0a0a0;
+}
+
+/* ─────────────────────────────────────
+   7. FUTURE
+───────────────────────────────────── */
+#future {
+  background: linear-gradient(160deg, var(--cream) 0%, #fff5f6 100%);
+}
+
+.future-steps {
+  position: relative;
+}
+
+.future-steps::before {
+  content: '';
+  position: absolute;
+  left: 28px;
+  top: 30px;
+  bottom: 30px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--rose), var(--gold));
+  border-radius: 2px;
+}
+
+.future-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 32px;
+  position: relative;
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: all 0.6s ease;
+}
+
+.future-step.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.future-step:last-child { margin-bottom: 0; }
+
+.step-dot {
+  width: 58px; height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--rose), var(--rose-deep));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.4rem;
+  box-shadow: 0 4px 16px rgba(212, 134, 140, 0.35);
+  position: relative;
+  z-index: 1;
+}
+
+.step-content {
+  padding-top: 12px;
+  flex: 1;
+}
+
+.step-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.step-desc {
+  font-size: 0.88rem;
+  color: var(--text-mid);
+  line-height: 1.8;
+}
+
+/* ─────────────────────────────────────
+   8. DETAILS
+───────────────────────────────────── */
+#details {
+  background: var(--white);
+}
+
+.details-card {
+  background: linear-gradient(145deg, var(--rose-blush), var(--white));
+  border: 1px solid rgba(232, 180, 184, 0.4);
+  border-radius: 24px;
+  padding: 36px 28px;
+  box-shadow: var(--shadow-soft);
+}
+
+.detail-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(232,180,184,0.25);
+}
+
+.detail-row:last-child { border-bottom: none; }
+
+.detail-label {
+  font-size: 0.78rem;
+  color: var(--rose-deep);
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  width: 80px;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.detail-val {
+  font-size: 0.92rem;
+  color: var(--text-mid);
+  line-height: 1.8;
+  flex: 1;
+}
+
+.detail-val strong {
+  color: var(--text-dark);
+  font-size: 1rem;
+}
+
+.caution-box {
+  margin-top: 28px;
+  background: rgba(201, 169, 110, 0.1);
+  border: 1px solid rgba(201, 169, 110, 0.35);
+  border-radius: 16px;
+  padding: 20px 24px;
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  line-height: 1.9;
+}
+
+.caution-box strong {
+  color: var(--gold);
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+}
+
+/* ─────────────────────────────────────
+   9. FINAL CTA
+───────────────────────────────────── */
+#final-cta {
+  background: linear-gradient(160deg, #fff5f6 0%, var(--rose-blush) 50%, #fff8f0 100%);
+  text-align: center;
+  padding: 100px 24px;
+}
+
+.final-cta-deco {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--rose-deep);
+  letter-spacing: 0.15em;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.final-cta h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.final-cta p {
+  font-size: 0.92rem;
+  color: var(--text-mid);
+  line-height: 2;
+  margin-bottom: 44px;
+}
+
+.cta-note {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  margin-top: 16px;
+  letter-spacing: 0.05em;
+}
+
+/* ─────────────────────────────────────
+   DIVIDERS
+───────────────────────────────────── */
+.section-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.section-divider::before,
+.section-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(232,180,184,0.5), transparent);
+}
+
+.divider-flower {
+  color: var(--rose);
+  font-size: 0.9rem;
+}
+
+/* ─────────────────────────────────────
+   FLOATING CTA
+───────────────────────────────────── */
+.float-cta {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.float-cta.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.float-cta .btn-cta {
+  font-size: 0.88rem;
+  padding: 14px 36px;
+  box-shadow: 0 8px 32px rgba(212, 134, 140, 0.5);
+}
+
+/* ─────────────────────────────────────
+   SCROLL ANIMATIONS
+───────────────────────────────────── */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─────────────────────────────────────
+   DECORATIVE LINE
+───────────────────────────────────── */
+.gold-line {
+  width: 40px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--rose), var(--gold));
+  margin: 0 auto 24px;
+  border-radius: 2px;
+}
+
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════
+     1. FIRST VIEW
+═══════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">For Beginner Entrepreneurs</div>
+
+    <h1 class="hero-catch">
+      商品がなくても、<br>
+      起業できる。<br>
+      <em>あなたの「できた！」</em>が<br>
+      すべての始まりです。
+    </h1>
+
+    <div class="hero-deco"></div>
+
+    <p class="hero-sub">
+      「何を売ればいいか分からない」<br>
+      「発信が怖い」「自信がない」<br>
+      そんな方こそ、このプログラムのために生まれてきました。<br><br>
+      商品はこちらで用意します。<br>
+      あなたはただ、<strong style="color:var(--text-dark)">一歩踏み出すだけでいい</strong>。
+    </p>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     2. WORRIES
+═══════════════════════════════════ -->
+<section id="worries">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="en">YOUR WORRIES</span>
+      <h2>こんなお悩み、<br>ありませんか？</h2>
+    </div>
+
+    <div class="worry-list">
+      <div class="worry-item">
+        <div class="worry-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="worry-text">
+          <strong>商品がないから起業できない…</strong>
+          何かオリジナル商品がないと始められないと思っている
+        </div>
+      </div>
+      <div class="worry-item">
+        <div class="worry-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="worry-text">
+          <strong>何を売ればいいか、全然分からない</strong>
+          スキルも特技もないと感じている
+        </div>
+      </div>
+      <div class="worry-item">
+        <div class="worry-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="worry-text">
+          <strong>SNS発信が怖い。批判されそう…</strong>
+          自分を出すのが苦手で、発信に踏み出せない
+        </div>
+      </div>
+      <div class="worry-item">
+        <div class="worry-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="worry-text">
+          <strong>自信がない。私なんかに…</strong>
+          起業できるのは特別な人だけだと思っている
+        </div>
+      </div>
+      <div class="worry-item">
+        <div class="worry-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="worry-text">
+          <strong>起業したいけど、最初の一歩が踏み出せない</strong>
+          考えるだけで、何ヶ月も、何年も経ってしまっている
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     3. TRUTH
+═══════════════════════════════════ -->
+<section id="truth">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="en">THE TRUTH</span>
+      <h2>実は、起業初心者が<br>一番必要なのは<br>「商品」ではありません</h2>
+    </div>
+
+    <div class="truth-quote fade-up">
+      <p>
+        起業で一番大切なのは、<br>
+        <em>「私にもできた！」という成功体験</em>です。
+      </p>
+    </div>
+
+    <div class="truth-body fade-up">
+      <p>
+        「商品を作らなければ」「スキルを磨かなければ」「フォロワーを増やさなければ」<br>
+        ……そうやって準備ばかりして、いつまでも動けない人がたくさんいます。
+      </p>
+
+      <div class="truth-highlight">
+        でも本当のことを言います。<br>
+        商品設計よりも先に、必要なことがあります。<br>
+        それは――<strong>実際に売れる喜びを体験すること</strong>。
+      </div>
+
+      <p>
+        売れた瞬間の感動。<br>
+        お客様に「ありがとう」と言われた時の温かさ。<br>
+        その体験が、あなたの自信を育て、行動力を生み出します。
+      </p>
+
+      <p>
+        だからこのプログラムでは、<br>
+        <strong style="color:var(--text-dark)">まず「体験」から始めます。</strong>
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     4. BENEFITS
+═══════════════════════════════════ -->
+<section id="benefits">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="en">WHAT YOU GAIN</span>
+      <h2>このプログラムで<br>得られるもの</h2>
+    </div>
+
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon">📱</span>
+        <div class="benefit-title">SNS発信の経験</div>
+        <div class="benefit-desc">苦手でも大丈夫。実践しながら発信力が自然と育ちます</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">💰</span>
+        <div class="benefit-title">収益化の体験</div>
+        <div class="benefit-desc">初めての収益。この感動があなたを変えます</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🤝</span>
+        <div class="benefit-title">販売の経験</div>
+        <div class="benefit-desc">商品を届ける喜び。ビジネスの醍醐味を実感できます</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">💌</span>
+        <div class="benefit-title">お客様対応の経験</div>
+        <div class="benefit-desc">「ありがとう」をもらえる。この体験が自信になります</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🧠</span>
+        <div class="benefit-title">脳科学の知識</div>
+        <div class="benefit-desc">なぜ動けないのか。脳の仕組みを知ると行動が変わります</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">✨</span>
+        <div class="benefit-title">揺るぎない自信</div>
+        <div class="benefit-desc">「私にもできた」が積み重なり、本物の自信が育ちます</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     5. WHY
+═══════════════════════════════════ -->
+<section id="why">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="en">WHY WE PREPARE</span>
+      <h2>なぜ商品を<br>こちらで用意するのか</h2>
+    </div>
+
+    <div class="why-card fade-up">
+      <div class="why-num">01</div>
+      <div class="why-title">商品設計で止まる人があまりにも多いから</div>
+      <div class="why-body">
+        「何を売ろう…」と考え続けて、半年、1年が過ぎていく。<br>
+        そのループを断ち切るために、商品の壁を取り除きました。
+      </div>
+    </div>
+
+    <div class="why-card fade-up">
+      <div class="why-num">02</div>
+      <div class="why-title">まず「実践」を優先してほしいから</div>
+      <div class="why-body">
+        ビジネスは学ぶより、やってみることで育ちます。<br>
+        準備が整ってから動くのではなく、動きながら準備をする。<br>
+        それがこのプログラムの哲学です。
+      </div>
+    </div>
+
+    <div class="why-card fade-up">
+      <div class="why-num">03</div>
+      <div class="why-title">将来の自分の商品作りにつなげてほしいから</div>
+      <div class="why-body">
+        このプログラムで得た経験と自信が、<br>
+        やがて「自分だけの商品」を生み出す土台になります。<br>
+        まずは土台作りから始めましょう。
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     6 & 7. FOR WHO
+═══════════════════════════════════ -->
+<section id="forwhom">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="en">FIT & NOT FIT</span>
+      <h2>こんな方に<br>ぴったりです</h2>
+    </div>
+
+    <div class="forwhom-block fade-up">
+      <div class="forwhom-label">
+        <span class="forwhom-emoji">💕</span>
+        <h3>こんな方におすすめ</h3>
+      </div>
+      <ul class="forwhom-list">
+        <li>起業したいけど何から始めればいいか分からない方</li>
+        <li>SNS発信が苦手・怖いと感じている方</li>
+        <li>商品がない・スキルがないと思っている方</li>
+        <li>自信をつけながら行動力を養いたい方</li>
+        <li>将来は自分の商品を作りたいと思っている方</li>
+        <li>収益化を実際に体験したい起業初心者の方</li>
+      </ul>
+    </div>
+
+    <div class="forwhom-block fade-up">
+      <div class="forwhom-label">
+        <span class="forwhom-emoji">🚫</span>
+        <h3>こんな方には向きません</h3>
+      </div>
+      <ul class="forwhom-list not-for">
+        <li>無料の情報だけを集めたい方</li>
+        <li>知識だけ得て満足したい方（行動しない方）</li>
+        <li>今すぐ行動する気持ちがない方</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     8. FUTURE
+═══════════════════════════════════ -->
+<section id="future">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="en">YOUR FUTURE</span>
+      <h2>受講後、あなたの世界は<br>こう変わります</h2>
+    </div>
+
+    <div class="future-steps">
+      <div class="future-step">
+        <div class="step-dot">🌸</div>
+        <div class="step-content">
+          <div class="step-title">はじめての収益を手にする</div>
+          <div class="step-desc">
+            「売れた！」という感動が、あなたの人生を変えます。
+            これが、すべての始まり。
+          </div>
+        </div>
+      </div>
+
+      <div class="future-step">
+        <div class="step-dot">💫</div>
+        <div class="step-content">
+          <div class="step-title">揺るぎない自信が育つ</div>
+          <div class="step-desc">
+            「私にもできた」が積み重なるたびに、
+            自信と行動力が自然と育っていきます。
+          </div>
+        </div>
+      </div>
+
+      <div class="future-step">
+        <div class="step-dot">🌟</div>
+        <div class="step-content">
+          <div class="step-title">自分の商品作りへステップアップ</div>
+          <div class="step-desc">
+            発信・集客・販売・お客様対応の経験を積んだあなたは、
+            次のステージへ進む準備が整っています。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="truth-highlight fade-up" style="margin-top:40px; text-align:center;">
+      「私には無理」と思っていたあなたが、<br>
+      <strong>「私にもできた」に変わる瞬間</strong>が、<br>
+      必ずやってきます。
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     9. DETAILS
+═══════════════════════════════════ -->
+<section id="details">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="en">PROGRAM DETAILS</span>
+      <h2>募集要項</h2>
+    </div>
+
+    <div class="details-card fade-up">
+      <div class="detail-row">
+        <div class="detail-label">内容</div>
+        <div class="detail-val">SNS発信・集客・販売・お客様対応の実践体験プログラム</div>
+      </div>
+      <div class="detail-row">
+        <div class="detail-label">商品</div>
+        <div class="detail-val">こちらで用意します（自分で用意する必要はありません）</div>
+      </div>
+      <div class="detail-row">
+        <div class="detail-label">対象</div>
+        <div class="detail-val">起業初心者・SNS発信に不安がある方・収益化を体験したい方</div>
+      </div>
+      <div class="detail-row">
+        <div class="detail-label">料金</div>
+        <div class="detail-val"><strong>有料プログラム</strong>（詳細は説明会にてお伝えします）</div>
+      </div>
+      <div class="detail-row">
+        <div class="detail-label">募集</div>
+        <div class="detail-val"><strong>期間限定・少人数制</strong>（定員になり次第締め切ります）</div>
+      </div>
+    </div>
+
+    <div class="caution-box fade-up">
+      <strong>⚠ ご注意</strong>
+      こちらは有料プログラムです。詳細な金額・内容・開始日については、説明会（個別にご案内）にて丁寧にお伝えします。まずはお気軽に「話だけ聞いてみる」感覚でご参加ください。
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     10. FINAL CTA
+═══════════════════════════════════ -->
+<section id="final-cta">
+  <div class="container">
+    <span class="final-cta-deco">Are you ready?</span>
+    <h2>
+      今日が、<br>
+      あなたの起業の<br>
+      最初の一歩になる日。
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <p>
+      商品がない。自信がない。発信が怖い。<br>
+      そんな「ない」を抱えたまま来てください。<br>
+      一緒に「できた！」を作りましょう。<br><br>
+      まずは話を聞くだけで大丈夫。<br>
+      押し売りは一切しません。<br>
+      あなたのペースで、前に進みましょう。
+    </p>
+
+    <div class="cta-note">
+      ＊ 無料相談ではなく有料プログラムの説明会です<br>
+      ＊ 申込義務は一切ありません。まずはお話だけどうぞ
+    </div>
+  </div>
+</section>
+
+
+
+
+<script>
+/* ── Scroll Animation ── */
+const observerOptions = {
+  threshold: 0.15,
+  rootMargin: '0px 0px -40px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, i * 80);
+    }
+  });
+}, observerOptions);
+
+document.querySelectorAll('.fade-up, .worry-item, .benefit-card, .future-step').forEach(el => {
+  observer.observe(el);
+});
+
+/* ── Staggered delays for groups ── */
+document.querySelectorAll('.worry-item').forEach((el, i) => {
+  el.style.transitionDelay = `${i * 0.1}s`;
+});
+
+document.querySelectorAll('.benefit-card').forEach((el, i) => {
+  el.style.transitionDelay = `${i * 0.1}s`;
+});
+
+document.querySelectorAll('.future-step').forEach((el, i) => {
+  el.style.transitionDelay = `${i * 0.15}s`;
+});
+
+/* ── Floating CTA ── */
+const floatCta = document.getElementById('floatCta');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 600) {
+    floatCta.classList.add('show');
+  } else {
+    floatCta.classList.remove('show');
+  }
+});
+</script>
+
+</body>
+</html>
